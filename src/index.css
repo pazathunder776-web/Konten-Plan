@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-dusty: #D88F98;
+  --color-dusty-dark: #BA6D77;
+  --color-softpink: #E8B0B0;
+  --color-peach: #F3C7B6;
+  --color-cream: #FFF0D9;
+  --color-canvas: #FFF8F3;
+  --color-cocoa: #704344;
+  --color-cocoa-dark: #543031;
+  --color-ink: #4A2C2D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #9E525B;
+    outline-offset: 2px;
+  }
+}
+
+.kp-gradient-bg {
+  background: linear-gradient(155deg, #FBECE7 0%, #FFF8F3 45%, #F8DFD6 100%);
+}
+
+.kp-card-tint {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(253, 241, 237, 0.92) 100%);
+}
+
+.kp-menu-card {
+  background: linear-gradient(90deg, #E8B8B5 0%, #ECC2BA 100%);
+  box-shadow: 0 3px 0 rgba(112, 67, 68, 0.14), 0 6px 16px rgba(112, 67, 68, 0.08);
+}
+
+.kp-menu-card:hover {
+  background: linear-gradient(90deg, #E3ACA9 0%, #E7B8AF 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,948 @@
+# MASTER PROMPT WEBSITE KONTENPLAN
+## Website Penjadwalan Konten Optimal dan Monitoring Performa Konten
+
+Buat sebuah website aplikasi manajemen perencanaan, produksi, penjadwalan, publikasi, dan evaluasi konten digital dengan nama **KONTENPLAN**.
+
+Website ini bukan sekadar website informasi atau landing page, melainkan sebuah aplikasi interaktif yang memiliki fitur-fitur yang benar-benar dapat digunakan. Setiap tombol, menu, formulir, navigasi, kalender, dan fitur lainnya harus memiliki fungsi yang jelas dan saling terhubung.
+
+Tujuan utama website ini adalah membantu pengguna mengelola proses pembuatan konten secara terstruktur, mulai dari menentukan strategi konten, menentukan target audiens, memilih platform, mengatur frekuensi dan waktu posting, menyusun content calendar, memproduksi konten, melakukan review dan approval, menjadwalkan publikasi, memantau performa, mengidentifikasi masalah, melakukan tindakan perbaikan, hingga mengevaluasi dan mengoptimalkan jadwal konten.
+
+**PENTING:** Jadikan dua dokumen referensi yang diberikan sebagai pedoman utama:
+1. Dokumen "PENJADWALAN KONTEN OPTIMAL" sebagai dasar alur kerja dan logika sistem.
+2. Dokumen "KontenPlan" sebagai dasar desain antarmuka dan struktur halaman aplikasi.
+
+Jangan mengubah alur utama yang sudah ditentukan dalam flowchart. Jangan menghilangkan tahapan, membalik urutan proses, atau membuat alur baru yang tidak sesuai dengan referensi.
+
+---
+
+# 1. KONSEP DAN IDENTITAS WEBSITE
+
+**Nama aplikasi:** KontenPlan
+
+**Tagline:** Rencanakan, Produksi, Publikasikan, dan Evaluasi Kontenmu.
+
+**Jenis aplikasi:** Website Content Planning and Scheduling Management System.
+
+**Tujuan aplikasi:**
+- Memudahkan pengguna merencanakan konten secara sistematis.
+- Membantu menentukan tujuan dan target audiens konten.
+- Mempermudah pengaturan platform, format, frekuensi, dan waktu publikasi.
+- Menyediakan content calendar yang terintegrasi dengan jadwal posting.
+- Mengelola proses produksi, pengunggahan, review, approval, dan revisi konten.
+- Membantu mengatur jadwal publikasi konten.
+- Menyediakan monitoring performa konten.
+- Membantu mengidentifikasi masalah dan menentukan tindakan perbaikan.
+- Menyediakan evaluasi untuk mengoptimalkan jadwal konten berikutnya.
+
+**Target pengguna:**
+- Content creator.
+- Social media specialist.
+- Admin media sosial.
+- Tim pemasaran digital.
+- Tim komunikasi dan publikasi.
+- Individu atau organisasi yang mengelola konten media sosial.
+
+Website harus menggunakan bahasa Indonesia sebagai bahasa utama. Gunakan istilah yang konsisten, sederhana, dan mudah dipahami oleh pengguna.
+
+# 2. DESAIN DAN TAMPILAN WEBSITE
+
+Ikuti desain mockup KontenPlan yang diberikan. Jangan membuat desain yang terlalu jauh dari referensi.
+
+## A. Tema visual
+
+Gunakan konsep desain:
+- Feminine, modern, minimalis, dan profesional.
+- Dominasi warna dusty pink, soft pink, peach, cream, dan cokelat.
+- Tampilan bersih, nyaman dilihat, serta tidak terlalu ramai.
+- Elemen visual menggunakan sudut membulat (rounded corners).
+- Gunakan shadow lembut untuk memberikan kesan kedalaman.
+- Gunakan ikon yang relevan dengan setiap fitur.
+
+Referensi palet warna:
+- Dusty pink: #D88F98
+- Soft pink: #E8B0B0
+- Peach: #F3C7B6
+- Cream: #FFF0D9
+- Dark brown: #704344
+- Light background: #FFF8F3
+- Text primary: #633F40
+
+Warna dapat disesuaikan sedikit agar kontras teks tetap nyaman dibaca.
+
+## B. Tipografi
+
+Gunakan font modern dan mudah dibaca. Judul dapat menggunakan font dengan karakter rounded dan sedikit tebal, sedangkan isi halaman menggunakan font sans-serif yang jelas.
+
+Hindari penggunaan terlalu banyak jenis font.
+
+## C. Komponen desain
+
+Gunakan:
+- Card dengan sudut membulat.
+- Tombol dengan ukuran proporsional.
+- Ikon untuk setiap menu.
+- Progress indicator untuk tahapan produksi.
+- Badge status seperti Draft, Menunggu Review, Revisi, Disetujui, Terjadwal, dan Dipublikasikan.
+- Grafik sederhana untuk monitoring performa.
+- Kalender interaktif.
+- Notifikasi untuk aktivitas penting.
+- Modal atau dialog konfirmasi untuk tindakan yang membutuhkan persetujuan.
+
+## D. Responsivitas
+
+Website harus dapat digunakan dengan baik melalui:
+- Laptop dan desktop.
+- Tablet.
+- Smartphone.
+
+Pada desktop, gunakan sidebar atau navigasi yang sesuai agar seluruh fitur mudah diakses.
+
+Pada smartphone, gunakan navigasi bawah (bottom navigation) seperti yang ditampilkan pada mockup, dengan menu:
+1. Beranda.
+2. Kalender.
+3. Monitoring.
+4. Pengaturan.
+
+Jangan sampai komponen bertumpuk, terpotong, atau keluar dari layar ketika ukuran perangkat berubah.
+
+# 3. STRUKTUR NAVIGASI WEBSITE
+
+Buat empat menu navigasi utama:
+
+1. Beranda
+2. Kalender
+3. Monitoring
+4. Pengaturan
+
+Selain itu, buat halaman atau subhalaman yang dapat diakses melalui menu dan tombol pada masing-masing halaman.
+
+Pastikan seluruh halaman saling terhubung dan pengguna dapat kembali ke halaman sebelumnya dengan mudah.
+
+---
+
+# 4. FITUR DAN FUNGSI UTAMA WEBSITE
+
+## A. HALAMAN BERANDA (DASHBOARD)
+
+Buat halaman utama dengan tampilan yang mengikuti halaman pertama mockup KontenPlan.
+
+Pada bagian atas, tampilkan:
+- Logo atau ikon KontenPlan.
+- Nama aplikasi KontenPlan.
+- Ikon notifikasi.
+- Sapaan pengguna, misalnya "Halo, Faza!"
+- Kalimat pembuka: "Yuk, rencanakan konten terbaikmu hari ini."
+
+Tambahkan lima menu utama berbentuk card atau tombol besar:
+
+**1. Tujuan Konten**
+
+Ketika diklik, pengguna diarahkan ke halaman pengisian tujuan konten.
+
+**2. Target Audiens**
+
+Ketika diklik, pengguna diarahkan ke halaman penentuan target audiens.
+
+**3. Platform & Format**
+
+Ketika diklik, pengguna diarahkan ke halaman pemilihan platform dan format konten.
+
+**4. Frekuensi & Waktu Posting**
+
+Ketika diklik, pengguna diarahkan ke halaman pengaturan frekuensi dan waktu posting.
+
+**5. Content Calendar**
+
+Ketika diklik, pengguna diarahkan ke kalender perencanaan konten.
+
+Di bawah kelima menu tersebut, tampilkan ringkasan aktivitas konten, seperti:
+- Jumlah konten yang sedang direncanakan.
+- Jumlah konten yang menunggu review.
+- Jumlah konten yang sudah disetujui.
+- Jumlah konten yang sudah dijadwalkan.
+- Jumlah konten yang sudah dipublikasikan.
+
+Tambahkan bagian "Jadwal Konten Terdekat" yang menampilkan beberapa konten berikutnya.
+
+Setiap card konten harus menampilkan:
+- Tanggal posting.
+- Nama atau judul konten.
+- Platform media sosial.
+- Waktu posting.
+- Status konten.
+
+Contoh:
+24 November 2026
+Instagram Post
+17.00 WIB
+Status: Terjadwal.
+
+Data pada dashboard harus diperbarui otomatis ketika pengguna menambahkan, mengubah, menghapus, atau memperbarui status konten.
+
+Jangan menggunakan angka statistik yang hanya bersifat dekoratif. Semua angka harus berasal dari data yang benar-benar tersimpan di sistem.
+
+## B. FITUR MENENTUKAN TUJUAN KONTEN
+
+Buat halaman khusus untuk menentukan tujuan konten.
+
+Sediakan pilihan tujuan yang dapat dipilih pengguna:
+- Meningkatkan brand awareness.
+- Meningkatkan engagement.
+- Memberikan informasi atau edukasi.
+- Meningkatkan jumlah pengikut.
+- Meningkatkan traffic.
+- Meningkatkan penjualan atau konversi.
+- Membangun komunitas.
+- Tujuan lainnya.
+
+Tambahkan kolom:
+- Nama atau tema kampanye.
+- Deskripsi tujuan konten.
+- Pesan utama yang ingin disampaikan.
+- Hasil yang ingin dicapai.
+- Indikator keberhasilan atau KPI.
+
+Pengguna dapat memilih lebih dari satu tujuan jika diperlukan.
+
+Sediakan tombol:
+- Simpan.
+- Kembali.
+- Lanjutkan.
+
+Data tujuan yang disimpan harus digunakan sebagai bagian dari perencanaan konten berikutnya.
+
+## C. FITUR MENENTUKAN TARGET AUDIENS
+
+Buat halaman penentuan target audiens dengan formulir yang mudah dipahami.
+
+Sediakan kolom:
+- Rentang usia.
+- Jenis kelamin (opsional).
+- Lokasi atau wilayah.
+- Pekerjaan atau status.
+- Minat dan ketertarikan.
+- Kebiasaan menggunakan media sosial.
+- Karakteristik audiens.
+- Kebutuhan atau permasalahan audiens.
+
+Sediakan pilihan kategori audiens, misalnya:
+- Pelajar.
+- Mahasiswa.
+- Pekerja.
+- Orang tua.
+- Masyarakat umum.
+- Komunitas tertentu.
+- Lainnya.
+
+Tambahkan kolom deskripsi agar pengguna dapat menjelaskan audiens secara lebih spesifik.
+
+Pastikan informasi target audiens dapat disimpan dan diedit kembali.
+
+## D. FITUR MENENTUKAN PLATFORM DAN FORMAT
+
+Buat halaman untuk memilih platform distribusi konten.
+
+Sediakan pilihan:
+- Instagram.
+- TikTok.
+- YouTube.
+- Facebook.
+- X.
+- LinkedIn.
+- Platform lainnya.
+
+Gunakan ikon masing-masing platform jika tersedia.
+
+Pengguna dapat memilih satu atau beberapa platform sekaligus.
+
+Setelah platform dipilih, tampilkan pilihan format konten yang sesuai.
+
+Contoh:
+
+Instagram:
+- Instagram Feed.
+- Instagram Reels.
+- Instagram Story.
+- Instagram Carousel.
+
+TikTok:
+- Video pendek.
+- Foto atau slideshow.
+
+YouTube:
+- YouTube Shorts.
+- Video panjang.
+
+Facebook:
+- Feed.
+- Reels.
+- Story.
+
+X:
+- Teks.
+- Gambar.
+- Video.
+
+LinkedIn:
+- Post teks.
+- Gambar.
+- Dokumen.
+- Video.
+
+Format harus dapat disesuaikan dengan platform yang dipilih.
+
+Tambahkan kolom:
+- Judul konten.
+- Deskripsi singkat.
+- Jenis atau kategori konten.
+- Pesan utama.
+- Call to Action (CTA), jika diperlukan.
+
+Simpan semua pilihan ke dalam sistem.
+
+## E. FITUR MENENTUKAN FREKUENSI DAN WAKTU POSTING
+
+Buat halaman untuk mengatur frekuensi dan waktu publikasi.
+
+Sediakan pilihan frekuensi:
+- Setiap hari.
+- 2–3 kali seminggu.
+- 4–5 kali seminggu.
+- Seminggu sekali.
+- Frekuensi khusus.
+
+Sediakan pilihan hari:
+- Senin.
+- Selasa.
+- Rabu.
+- Kamis.
+- Jumat.
+- Sabtu.
+- Minggu.
+
+Tambahkan pengaturan jam posting menggunakan pemilih waktu (time picker).
+
+Pengguna dapat mengatur lebih dari satu jadwal posting.
+
+Sediakan pilihan zona waktu dengan default WIB (Asia/Jakarta).
+
+PENTING:
+- Jadwal harus dapat disesuaikan secara manual.
+- Jangan mengunci pengguna pada jam posting tertentu.
+- Hindari jadwal ganda pada konten yang sama tanpa konfirmasi.
+- Berikan peringatan apabila ada dua konten yang dijadwalkan pada platform dan waktu yang sama.
+- Semua jadwal yang dibuat harus terhubung dengan Content Calendar.
+
+## F. FITUR CONTENT CALENDAR
+
+Buat kalender konten yang interaktif.
+
+Fitur kalender harus menyediakan:
+- Tampilan bulanan.
+- Tampilan mingguan.
+- Tampilan harian.
+- Navigasi bulan sebelumnya dan berikutnya.
+- Penambahan konten langsung melalui tanggal kalender.
+- Pengeditan jadwal.
+- Penghapusan jadwal.
+- Pemindahan jadwal ke tanggal lain.
+- Penyaringan berdasarkan platform.
+- Penyaringan berdasarkan status konten.
+
+Setiap konten pada kalender harus menampilkan:
+- Judul konten.
+- Platform.
+- Format konten.
+- Waktu posting.
+- Status konten.
+
+Gunakan warna status yang berbeda agar mudah dikenali.
+
+Ketika tanggal dipilih, tampilkan seluruh konten yang direncanakan pada tanggal tersebut.
+
+Pengguna dapat mengklik salah satu konten untuk membuka detail konten.
+
+Buat tombol "Tambah Konten" yang membuka formulir pembuatan konten baru.
+
+Setiap konten baru harus otomatis tersimpan dan muncul pada kalender serta dashboard.
+
+---
+
+# 5. FITUR PRODUKSI DAN EDITING KONTEN
+
+Fitur ini harus mengikuti halaman kedua mockup KontenPlan dan tahapan pada flowchart.
+
+Buat halaman bernama **Produksi Konten**.
+
+Tambahkan deskripsi:
+"Siapkan dan edit kontenmu!"
+
+Tampilkan progress tahapan dengan tiga langkah:
+
+1. Produksi.
+2. Review.
+3. Revisi.
+
+Ketiga langkah harus menunjukkan posisi tahapan konten yang sedang berlangsung.
+
+## A. Tahap Produksi
+
+Sediakan area unggah konten dengan tombol "Unggah Konten".
+
+Pengguna dapat mengunggah:
+- Gambar.
+- Video.
+- File dokumen pendukung.
+
+Sediakan kolom informasi:
+- Judul konten.
+- Deskripsi konten.
+- Caption.
+- Hashtag.
+- Platform tujuan.
+- Format konten.
+- Tanggal rencana publikasi.
+- Waktu rencana publikasi.
+- Catatan tambahan.
+
+Tampilkan preview file yang telah diunggah.
+
+Pastikan pengguna dapat mengganti atau menghapus file sebelum mengirimkan konten untuk review.
+
+Validasi jenis dan ukuran file agar pengguna mendapatkan informasi apabila file tidak dapat diunggah.
+
+## B. Tahap Review dan Approval
+
+Setelah konten selesai diproduksi, pengguna dapat mengirimkannya ke tahap review.
+
+Sistem mengubah status menjadi "Menunggu Review".
+
+Tampilkan informasi:
+"Konten sedang menunggu review oleh tim terkait."
+
+Sediakan dua keputusan:
+
+**ACC (Disetujui)**
+
+Jika konten disetujui:
+- Status berubah menjadi "Disetujui".
+- Pengguna dapat melanjutkan ke proses penjadwalan dan publikasi.
+- Konten tidak perlu melewati revisi lagi.
+
+**NON ACC (Tidak Disetujui)**
+
+Jika konten tidak disetujui:
+- Status berubah menjadi "Perlu Revisi".
+- Tampilkan kolom alasan revisi.
+- Tampilkan catatan atau masukan dari reviewer.
+- Pengguna diarahkan kembali ke proses revisi konten.
+
+Pastikan keputusan ACC dan NON ACC benar-benar memengaruhi alur kerja.
+
+## C. Tahap Revisi Konten
+
+Apabila konten mendapatkan keputusan NON ACC, tampilkan halaman revisi.
+
+Sediakan:
+- File konten sebelumnya.
+- Catatan dari reviewer.
+- Kolom tanggapan.
+- Fitur unggah file revisi.
+- Tombol "Kirim Ulang untuk Review".
+
+Setelah pengguna mengirimkan hasil revisi, status kembali menjadi "Menunggu Review".
+
+Proses ini dapat dilakukan berulang kali sampai konten mendapatkan persetujuan.
+
+**PENTING:** Konten yang belum mendapatkan persetujuan tidak boleh masuk ke proses penjadwalan dan publikasi.
+
+---
+
+# 6. FITUR PENJADWALAN DAN PUBLIKASI
+
+Setelah konten mendapatkan status ACC atau Disetujui, pengguna dapat melanjutkan ke halaman penjadwalan dan publikasi.
+
+Halaman harus menampilkan:
+- Judul konten.
+- Preview konten.
+- Platform tujuan.
+- Format konten.
+- Caption.
+- Tanggal publikasi.
+- Waktu publikasi.
+- Status persetujuan.
+
+Pengguna dapat menentukan atau mengubah tanggal dan waktu publikasi.
+
+Sediakan tombol:
+- Jadwalkan Publikasi.
+- Ubah Jadwal.
+- Batalkan Jadwal.
+- Publikasikan Sekarang (jika fitur integrasi tersedia).
+
+Setelah jadwal disimpan:
+- Status berubah menjadi "Terjadwal".
+- Konten muncul pada Content Calendar.
+- Konten muncul pada bagian jadwal terdekat di dashboard.
+- Sistem menyimpan tanggal dan waktu publikasi.
+
+PENTING MENGENAI PUBLIKASI:
+Jika website belum memiliki integrasi resmi dengan API Instagram, TikTok, YouTube, atau platform lainnya, jangan mengklaim bahwa konten benar-benar otomatis terunggah ke media sosial.
+
+Dalam kondisi tersebut, buat sistem penjadwalan internal yang berfungsi untuk mengelola jadwal dan memberikan pengingat kepada pengguna ketika waktu publikasi tiba.
+
+Sediakan tombol untuk memperbarui status menjadi "Dipublikasikan" setelah pengguna benar-benar mengunggah konten ke platform tujuan.
+
+Sediakan kolom tanggal dan waktu publikasi aktual.
+
+Jika integrasi API nantinya ditambahkan, sistem harus dapat dikembangkan tanpa mengubah keseluruhan alur aplikasi.
+
+---
+
+# 7. FITUR MONITORING PERFORMA KONTEN
+
+Buat halaman khusus bernama **Monitoring**.
+
+Halaman ini mengikuti tahapan pada bagian kanan flowchart.
+
+Tujuannya adalah membantu pengguna mengetahui apakah konten yang telah dipublikasikan mencapai target yang diharapkan.
+
+Tampilkan daftar konten yang sudah dipublikasikan.
+
+Untuk setiap konten, sediakan data:
+- Nama konten.
+- Platform.
+- Tanggal publikasi.
+- Jumlah views.
+- Jumlah likes.
+- Jumlah komentar.
+- Jumlah shares.
+- Jumlah saves.
+- Reach, jika tersedia.
+- Engagement rate, jika data pendukung tersedia.
+
+Sediakan formulir untuk memasukkan data performa secara manual.
+
+Data harus dapat diperbarui sesuai perkembangan performa konten.
+
+Buat visualisasi grafik untuk:
+- Perbandingan performa antar konten.
+- Performa berdasarkan platform.
+- Perkembangan engagement.
+- Performa berdasarkan waktu publikasi.
+
+Tambahkan filter berdasarkan:
+- Tanggal.
+- Platform.
+- Nama konten.
+- Jenis konten.
+
+Pastikan grafik dan angka diperoleh dari data yang dimasukkan atau diimpor oleh pengguna, bukan angka contoh yang dianggap sebagai data nyata.
+
+Jika belum ada data, tampilkan empty state dengan keterangan:
+"Belum ada data monitoring. Mulai masukkan performa konten yang sudah dipublikasikan."
+
+## A. Identifikasi Masalah
+
+Setelah monitoring, sistem menyediakan tahap identifikasi masalah.
+
+Pengguna dapat menentukan apakah konten telah mencapai target yang ditetapkan.
+
+Sediakan dua keputusan:
+
+**ACC**
+
+Artinya performa konten telah memenuhi target atau dianggap cukup baik.
+
+Jika ACC:
+- Pengguna diarahkan ke tahap Evaluasi dan Optimasi Jadwal.
+
+**NON ACC**
+
+Artinya performa konten belum mencapai target atau ditemukan masalah.
+
+Jika NON ACC:
+- Pengguna diarahkan ke tahap Identifikasi Masalah.
+- Sistem menampilkan formulir untuk mencatat masalah yang ditemukan.
+
+Contoh masalah:
+- Engagement rendah.
+- Views tidak mencapai target.
+- Jumlah komentar sedikit.
+- Waktu posting kurang efektif.
+- Konten kurang relevan dengan audiens.
+- Format konten kurang sesuai.
+- Caption atau pesan konten kurang menarik.
+
+Pengguna juga dapat menuliskan masalah lainnya secara manual.
+
+## B. Tindakan Perbaikan
+
+Setelah masalah diidentifikasi, tampilkan halaman tindakan perbaikan.
+
+Sediakan kolom:
+- Masalah yang ditemukan.
+- Penyebab atau dugaan penyebab.
+- Tindakan perbaikan yang akan dilakukan.
+- Prioritas perbaikan.
+- Catatan tambahan.
+
+Contoh tindakan:
+- Mengubah waktu publikasi.
+- Mengubah frekuensi posting.
+- Mengganti format konten.
+- Memperbaiki caption.
+- Menyesuaikan tema konten.
+- Menyesuaikan konten dengan target audiens.
+
+Setelah tindakan perbaikan disimpan, pengguna diarahkan kembali ke proses Penjadwalan dan Publikasi.
+
+Sistem harus memungkinkan pengguna memperbarui jadwal konten berdasarkan tindakan perbaikan yang sudah ditentukan.
+
+Jangan langsung mengarahkan pengguna ke tahap selesai apabila keputusan sebelumnya adalah NON ACC.
+
+---
+
+# 8. FITUR EVALUASI DAN OPTIMASI JADWAL
+
+Tahap ini dilakukan setelah hasil monitoring mendapatkan keputusan ACC.
+
+Buat halaman khusus untuk Evaluasi dan Optimasi Jadwal.
+
+Tampilkan ringkasan:
+- Tujuan konten awal.
+- Target audiens.
+- Platform yang digunakan.
+- Frekuensi posting.
+- Waktu publikasi.
+- Hasil monitoring.
+- Target yang tercapai.
+- Catatan evaluasi.
+
+Sediakan kolom evaluasi:
+- Hal yang sudah berjalan dengan baik.
+- Hal yang perlu ditingkatkan.
+- Waktu posting yang dinilai efektif.
+- Platform dengan performa terbaik.
+- Rekomendasi jadwal selanjutnya.
+- Catatan tambahan.
+
+Pengguna dapat menyimpan hasil evaluasi.
+
+Sistem harus dapat menggunakan hasil evaluasi tersebut sebagai referensi perencanaan konten berikutnya.
+
+Setelah evaluasi selesai, tampilkan notifikasi:
+
+"Kontenmu berhasil dipublikasikan dan dievaluasi!"
+
+Tampilkan tombol:
+- Lihat Ringkasan.
+- Kembali ke Beranda.
+- Buat Perencanaan Baru.
+
+Pastikan proses evaluasi menjadi bagian dari siklus perencanaan berikutnya, sehingga pengguna dapat terus meningkatkan efektivitas jadwal konten.
+
+---
+
+# 9. FITUR PENGATURAN
+
+Buat halaman pengaturan dengan beberapa bagian.
+
+**A. Profil Pengguna**
+- Nama pengguna.
+- Email.
+- Foto profil.
+- Edit informasi profil.
+
+**B. Pengaturan Notifikasi**
+- Pengingat jadwal posting.
+- Notifikasi konten yang menunggu review.
+- Notifikasi konten yang mendapatkan keputusan.
+- Pengingat evaluasi konten.
+
+**C. Pengaturan Aplikasi**
+- Zona waktu.
+- Preferensi tampilan.
+- Pengaturan bahasa.
+
+**D. Pengaturan Data**
+- Ekspor data konten.
+- Ekspor jadwal.
+- Ekspor laporan monitoring.
+
+Sediakan tombol simpan perubahan.
+
+---
+
+# 10. ALUR KERJA UTAMA SISTEM (WAJIB DIPERTAHANKAN)
+
+Bagian ini merupakan bagian paling penting dari website.
+
+Implementasikan flowchart "PENJADWALAN KONTEN OPTIMAL" sebagai logika utama aplikasi.
+
+Urutan proses harus sebagai berikut:
+
+**TAHAP 1 — PERENCANAAN KONTEN**
+
+1. Mulai.
+2. Menentukan Tujuan Konten.
+3. Menentukan Target Audiens.
+4. Menentukan Platform dan Format.
+5. Menentukan Frekuensi dan Waktu Posting.
+6. Menentukan Content Calendar.
+
+**TAHAP 2 — PRODUKSI DAN APPROVAL**
+
+7. Produksi dan Editing Konten.
+8. Review dan Approval.
+
+Pada tahap Review dan Approval terdapat dua kemungkinan:
+
+- ACC: lanjut ke Penjadwalan dan Publikasi.
+- NON ACC: masuk ke Revisi Konten, kemudian kembali ke Produksi dan Editing Konten untuk diproses ulang.
+
+Proses revisi harus dapat berlangsung berulang kali sampai mendapatkan ACC.
+
+**TAHAP 3 — PUBLIKASI DAN MONITORING**
+
+9. Penjadwalan dan Publikasi.
+10. Monitoring Performa Konten.
+
+Pada tahap Monitoring Performa Konten terdapat dua kemungkinan:
+
+- ACC: lanjut ke Evaluasi dan Optimasi Jadwal.
+- NON ACC: lanjut ke Identifikasi Masalah, kemudian Tindakan Perbaikan, lalu kembali ke Penjadwalan dan Publikasi.
+
+Proses perbaikan dapat dilakukan berulang kali sampai mendapatkan hasil yang memenuhi kriteria evaluasi.
+
+**TAHAP 4 — PENYELESAIAN**
+
+11. Evaluasi dan Optimasi Jadwal.
+12. Selesai.
+
+Gunakan status dan kondisi yang benar-benar mengatur perpindahan proses.
+
+Jangan membuat seluruh tahapan hanya sebagai tampilan visual. Setiap keputusan ACC dan NON ACC harus menjalankan tindakan yang sesuai.
+
+---
+
+# 11. SISTEM STATUS KONTEN
+
+Gunakan sistem status berikut agar pengguna dapat mengetahui posisi setiap konten:
+
+| Status | Keterangan |
+|---|---|
+| Draft | Konten masih dalam tahap perencanaan |
+| Produksi | Konten sedang dibuat atau diedit |
+| Menunggu Review | Konten menunggu persetujuan |
+| Perlu Revisi | Konten mendapatkan keputusan NON ACC |
+| Disetujui | Konten mendapatkan keputusan ACC |
+| Terjadwal | Konten sudah memiliki jadwal publikasi |
+| Dipublikasikan | Konten sudah diunggah ke platform |
+| Monitoring | Konten sedang dipantau performanya |
+| Perlu Perbaikan | Hasil monitoring belum memenuhi target |
+| Dievaluasi | Konten sudah melalui tahap evaluasi |
+| Selesai | Siklus konten telah diselesaikan |
+
+Status harus berubah secara otomatis berdasarkan tindakan yang dilakukan pengguna.
+
+Jangan membiarkan status berubah tanpa mengikuti aturan alur kerja.
+
+---
+
+# 12. SISTEM PENYIMPANAN DATA
+
+Pastikan website memiliki sistem penyimpanan data yang berfungsi.
+
+Gunakan database yang sesuai dengan teknologi yang tersedia, misalnya Supabase, PostgreSQL, atau database lain yang kompatibel.
+
+Data minimal yang harus disimpan meliputi:
+
+1. Data pengguna.
+2. Data perencanaan konten.
+3. Data tujuan konten.
+4. Data target audiens.
+5. Data platform dan format.
+6. Data frekuensi dan jadwal posting.
+7. Data content calendar.
+8. Data file konten.
+9. Data review dan approval.
+10. Data revisi.
+11. Data publikasi.
+12. Data monitoring.
+13. Data identifikasi masalah.
+14. Data tindakan perbaikan.
+15. Data evaluasi.
+
+Setiap konten harus memiliki identitas atau ID unik agar seluruh prosesnya dapat ditelusuri.
+
+Hubungkan seluruh data menggunakan identitas konten yang sama.
+
+Pastikan:
+- Data tidak hilang ketika halaman dimuat ulang.
+- Data tetap tersimpan setelah pengguna keluar dan masuk kembali.
+- Perubahan data langsung diperbarui pada halaman terkait.
+- Pengguna dapat mengedit dan menghapus data sesuai ketentuan.
+- Tidak terjadi duplikasi data ketika tombol diklik berulang kali.
+- Data satu pengguna tidak dapat diakses pengguna lain tanpa izin.
+
+Jika menggunakan autentikasi, buat sistem login dan registrasi yang berfungsi, serta pastikan pengguna diarahkan ke dashboard setelah berhasil login.
+
+Jangan menggunakan tombol login atau registrasi yang hanya menjadi pajangan.
+
+---
+
+# 13. PENGALAMAN PENGGUNA DAN VALIDASI
+
+Pastikan website mudah digunakan oleh orang yang baru pertama kali mengaksesnya.
+
+Terapkan ketentuan berikut:
+
+1. Setiap tombol harus memiliki fungsi nyata.
+2. Setiap formulir harus dapat diisi dan disimpan.
+3. Setiap menu harus mengarah ke halaman yang benar.
+4. Setiap data yang ditambahkan harus muncul pada halaman terkait.
+5. Setiap perubahan harus langsung tercermin pada dashboard dan kalender.
+6. Berikan pesan berhasil ketika data berhasil disimpan.
+7. Berikan pesan kesalahan yang jelas ketika proses gagal.
+8. Gunakan konfirmasi sebelum menghapus data.
+9. Sediakan tombol kembali pada halaman yang membutuhkan navigasi lanjutan.
+10. Tampilkan indikator loading ketika sistem sedang memproses data.
+11. Jangan menampilkan halaman kosong tanpa penjelasan.
+12. Sediakan empty state jika belum ada data.
+13. Validasi kolom wajib sebelum formulir dikirim.
+14. Pastikan tanggal dan jam menggunakan format yang konsisten.
+15. Pastikan file yang diunggah dapat ditampilkan kembali.
+16. Hindari pengiriman formulir berulang akibat klik ganda.
+
+Jika terjadi kesalahan, tampilkan pesan yang mudah dimengerti, bukan hanya pesan error teknis.
+
+---
+
+# 14. KETENTUAN TEKNIS PEMBUATAN WEBSITE
+
+Gunakan teknologi modern yang stabil dan sesuai dengan kemampuan platform pembuat website.
+
+Ketentuan:
+- Gunakan struktur kode yang rapi dan modular.
+- Pisahkan komponen berdasarkan halaman dan fungsi.
+- Gunakan sistem routing yang jelas.
+- Gunakan database untuk menyimpan data.
+- Gunakan sistem autentikasi jika diperlukan.
+- Pastikan pengelolaan file berjalan dengan benar.
+- Pastikan seluruh fitur dapat digunakan pada browser modern.
+- Pastikan tidak ada tautan yang rusak.
+- Pastikan tidak ada tombol yang tidak berfungsi.
+- Pastikan tidak ada error JavaScript yang mengganggu fungsi website.
+- Pastikan tidak ada data contoh yang tercampur dengan data pengguna sebenarnya.
+
+Jangan hanya membuat frontend atau tampilan visual.
+
+Implementasikan frontend dan backend yang saling terhubung.
+
+Apabila terdapat fitur yang memerlukan integrasi pihak ketiga, seperti publikasi otomatis ke Instagram atau TikTok, jelaskan keterbatasannya dan buat mekanisme alternatif yang tetap dapat digunakan.
+
+Jangan membuat klaim bahwa integrasi eksternal sudah aktif apabila belum benar-benar dikonfigurasi.
+
+---
+
+# 15. PENGUJIAN WEBSITE
+
+Sebelum menyelesaikan website, lakukan pengujian terhadap seluruh fitur.
+
+Gunakan skenario berikut:
+
+**Pengujian 1: Perencanaan**
+- Tambahkan tujuan konten.
+- Tambahkan target audiens.
+- Pilih platform dan format.
+- Tentukan frekuensi serta waktu posting.
+- Buat content calendar.
+- Pastikan seluruh data tersimpan.
+
+**Pengujian 2: Produksi**
+- Tambahkan konten.
+- Unggah file.
+- Isi caption dan informasi konten.
+- Kirim untuk review.
+- Pastikan status berubah menjadi Menunggu Review.
+
+**Pengujian 3: Approval NON ACC**
+- Berikan keputusan NON ACC.
+- Isi alasan revisi.
+- Pastikan konten masuk ke tahap revisi.
+- Unggah hasil revisi.
+- Kirim ulang untuk review.
+
+**Pengujian 4: Approval ACC**
+- Berikan keputusan ACC.
+- Pastikan konten dapat melanjutkan ke penjadwalan.
+
+**Pengujian 5: Penjadwalan dan Publikasi**
+- Tentukan tanggal dan waktu.
+- Simpan jadwal.
+- Pastikan konten muncul di kalender.
+- Perbarui status setelah publikasi benar-benar dilakukan.
+
+**Pengujian 6: Monitoring NON ACC**
+- Masukkan data performa.
+- Tentukan bahwa hasil belum memenuhi target.
+- Identifikasi masalah.
+- Buat tindakan perbaikan.
+- Pastikan alur kembali ke Penjadwalan dan Publikasi.
+
+**Pengujian 7: Monitoring ACC**
+- Masukkan data performa.
+- Tentukan bahwa hasil memenuhi target.
+- Lanjutkan ke evaluasi dan optimasi jadwal.
+- Simpan hasil evaluasi.
+- Pastikan proses dapat diselesaikan.
+
+**Pengujian 8: Penyimpanan**
+- Muat ulang halaman.
+- Keluar dan masuk kembali.
+- Pastikan data tetap tersedia.
+
+**Pengujian 9: Responsivitas**
+- Periksa tampilan desktop.
+- Periksa tampilan tablet.
+- Periksa tampilan smartphone.
+
+Perbaiki setiap kesalahan yang ditemukan sebelum website dinyatakan selesai.
+
+---
+
+# 16. HASIL AKHIR YANG DIHARAPKAN
+
+Buat website KontenPlan yang memiliki karakteristik berikut:
+
+1. Memiliki desain yang konsisten dengan mockup.
+2. Memiliki seluruh fitur utama yang sudah dijelaskan.
+3. Memiliki navigasi yang mudah dipahami.
+4. Memiliki kalender konten yang interaktif.
+5. Memiliki sistem produksi, review, approval, dan revisi.
+6. Memiliki sistem penjadwalan dan publikasi.
+7. Memiliki monitoring performa konten.
+8. Memiliki proses identifikasi masalah dan tindakan perbaikan.
+9. Memiliki evaluasi dan optimasi jadwal.
+10. Memiliki sistem penyimpanan data yang berfungsi.
+11. Memiliki alur ACC dan NON ACC yang sesuai dengan flowchart.
+12. Dapat digunakan melalui desktop maupun smartphone.
+
+**INSTRUKSI AKHIR:**
+
+Bangun aplikasi secara utuh, bukan hanya membuat desain halaman atau prototype statis.
+
+Prioritaskan fungsi sistem dan kesesuaian alur kerja dengan flowchart, kemudian sesuaikan desainnya dengan mockup KontenPlan.
+
+Jangan menghilangkan fitur hanya karena ingin menyederhanakan proses pembuatan.
+
+Jangan membuat fitur yang hanya terlihat menarik tetapi tidak memiliki fungsi.
+
+Pastikan semua halaman saling terhubung, semua data tersimpan, semua tombol dapat digunakan, dan seluruh alur proses dapat dijalankan dari awal hingga selesai.
+
+Jika proses pembangunan harus dilakukan secara bertahap, selesaikan setiap modul dengan baik dan pastikan modul tersebut dapat terintegrasi dengan modul lainnya.
+
+Sebelum menyatakan website selesai, lakukan pengecekan menyeluruh terhadap seluruh fungsi, alur kerja, tampilan, dan penyimpanan data.
+
+**Hasil akhir yang diinginkan adalah website KONTENPLAN yang siap diuji dan digunakan, bukan sekadar mockup visual.**
